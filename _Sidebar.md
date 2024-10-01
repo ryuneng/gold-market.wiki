@@ -9,6 +9,7 @@
 <br>
 
 ### 🤔 고민한 흔적
-  * []()
+  * [JPA Auditing을 활용한 엔티티 생성 및 수정 시간 관리를 위한 Base 클래스 선택 과정](https://github.com/ryuneng/gold-market/wiki/JPA-Auditing%EC%9D%84-%ED%99%9C%EC%9A%A9%ED%95%9C-%EC%97%94%ED%8B%B0%ED%8B%B0-%EC%83%9D%EC%84%B1-%EB%B0%8F-%EC%88%98%EC%A0%95-%EC%8B%9C%EA%B0%84-%EA%B4%80%EB%A6%AC%EB%A5%BC-%EC%9C%84%ED%95%9C-Base-%ED%81%B4%EB%9E%98%EC%8A%A4-%EC%84%A0%ED%83%9D-%EA%B3%BC%EC%A0%95)
+  * [테스트용 데이터베이스 분리](https://github.com/ryuneng/gold-market/wiki/%ED%85%8C%EC%8A%A4%ED%8A%B8%EC%9A%A9-%EB%8D%B0%EC%9D%B4%ED%84%B0%EB%B2%A0%EC%9D%B4%EC%8A%A4-%EB%B6%84%EB%A6%AC)
 
 <br>
